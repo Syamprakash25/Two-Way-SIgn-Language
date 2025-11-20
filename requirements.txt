@@ -1,0 +1,13 @@
+torch>=2.0
+opencv-python
+mediapipe
+pyqt5
+whisper   # or openai-whisper
+pyttsx3
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+tqdm
+pillow
